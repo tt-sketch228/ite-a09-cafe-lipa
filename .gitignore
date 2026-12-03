@@ -1,0 +1,9 @@
+# Ignore the dist folder
+dist/
+
+# Ignore all .txt files except allergens.txt
+*.txt
+!allergens.txt
+
+# Ignore payment.env
+payment.env
